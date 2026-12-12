@@ -11,6 +11,7 @@ To write a Python program to check whether the given number is **even** or **odd
    - Else, print `"ODD"`.
 4. End the program.
 
+
 ## 🧾 Program
 ```py
 a=int(input())
